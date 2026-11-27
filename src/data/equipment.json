@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "inv": "УКТ-000142",
+    "name": "Системный блок Intel Core i5",
+    "specs": "Intel Core i5-12400 · 16 ГБ · 512 ГБ",
+    "category": "Компьютер",
+    "room": "А-301",
+    "responsible": "Иванов И. П.",
+    "status": "Исправна",
+    "date": "24.11.2026"
+  },
+  {
+    "id": 2,
+    "inv": "УКТ-000143",
+    "name": "Монитор Dell 24",
+    "specs": "Dell P2422H · 23.8\" · Full HD",
+    "category": "Монитор",
+    "room": "А-301",
+    "responsible": "Иванов И. П.",
+    "status": "Исправна",
+    "date": "24.11.2026"
+  },
+  {
+    "id": 3,
+    "inv": "УКТ-000144",
+    "name": "Системный блок AMD Ryzen 5",
+    "specs": "AMD Ryzen 5 5600G · 16 ГБ · 512 ГБ",
+    "category": "Компьютер",
+    "room": "Б-214",
+    "responsible": "Петрова Е. А.",
+    "status": "Исправна",
+    "date": "23.11.2026"
+  },
+  {
+    "id": 4,
+    "inv": "УКТ-000145",
+    "name": "Ноутбук Lenovo ThinkPad",
+    "specs": "ThinkPad E14 · Intel Core i5 · 8 ГБ",
+    "category": "Ноутбук",
+    "room": "В-108",
+    "responsible": "Смирнов А. В.",
+    "status": "В ремонте",
+    "date": "25.11.2026"
+  },
+  {
+    "id": 5,
+    "inv": "УКТ-000146",
+    "name": "Монитор Samsung 22",
+    "specs": "Samsung S22F350 · 21.5\" · Full HD",
+    "category": "Монитор",
+    "room": "Б-214",
+    "responsible": "Петрова Е. А.",
+    "status": "Списана",
+    "date": "18.11.2026"
+  }
+]
