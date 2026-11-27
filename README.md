@@ -1,16 +1,67 @@
-# React + Vite
+# CCEA — Учет компьютерной техники в учебных аудиториях
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Клиентская часть (SPA) информационной системы для инвентаризации, учета и контроля состояния компьютерной техники в учебных аудиториях университета.
 
-Currently, two official plugins are available:
+## Стек технологий
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* **React** — библиотека для построения пользовательского интерфейса.
+* **Vite** — инструмент сборки и сервер для локальной разработки.
+* **React Router** — клиентская маршрутизация между страницами без перезагрузки.
+* **Lucide React** — набор векторных иконок.
+* **CSS3** — кастомная стилизации компонентов и сетки.
 
-## React Compiler
+## Структура проекта v 0.1.0
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```text
+ccea-client/
+├── src/
+│   ├── api/                 # Слой работы с данными (имитация REST API запросов)
+│   │   ├── authApi.js       # Авторизация пользователя
+│   │   └── equipmentApi.js  # Получение и добавление данных по технике
+│   ├── components/          # Переиспользуемые компоненты интерфейса
+│   │   ├── business/        # Бизнес-компоненты (EquipmentFormModal.jsx)
+│   │   ├── layout/          # Общий каркас и навигация (MainLayout.jsx)
+│   │   └── ui/              # Базовые UI-элементы (Modal.jsx)
+│   ├── context/             # Глобальное состояние приложения
+│   │   └── AuthContext.jsx  # Контекст авторизации, роли и хранение сессии
+│   ├── data/                # Временные JSON-данные (до подключения бэкенда)
+│   │   ├── equipment.json   # Реестр компьютерной техники
+│   │   ├── responsibles.json# Материально ответственные лица
+│   │   ├── rooms.json       # Учебные аудитории
+│   │   └── users.json       # Учетные записи пользователей
+│   ├── pages/               # Страницы приложения
+│   │   ├── AnalyticsPage.jsx        # Аналитика и отчетность
+│   │   ├── DirectoriesPage.jsx      # Справочники (аудитории, МОЛ, ремонты)
+│   │   ├── EquipmentDetailPage.jsx  # Карточка единицы техники
+│   │   ├── EquipmentListPage.jsx    # Главный реестр техники
+│   │   ├── LoginPage.jsx            # Страница входа
+│   │   └── NotFoundPage.jsx         # Страница 404
+│   ├── router/              # Маршрутизация и защита приватных разделов
+│   │   └── AppRouter.jsx
+│   ├── App.jsx              # Корневой компонент приложения
+│   ├── main.jsx             # Точка входа и монтирование React
+│   └── index.css            # Глобальные стили
+└── package.json
+```
 
-## Expanding the ESLint configuration
+## Запуск проекта локально
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Установите зависимости:
+   ```bash
+   npm install
+   ```
+
+2. Запустите сервер разработки:
+   ```bash
+   npm run dev
+   ```
+
+3. Откройте приложение в браузере по адресу `http://localhost:5173/`.
+
+## Тестовые учетные записи для входа
+
+| Роль | Логин | Пароль |
+| :--- | :--- | :--- |
+| Администратор (ИТ-специалист) | `admin` | `admin` |
+| Оператор учета (МОЛ / Комиссия) | `operator` | `operator` |
+| Бухгалтер | `accountant` | `accountant` |
